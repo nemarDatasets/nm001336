@@ -1,0 +1,101 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Ashish \tRanjan \tMishra": {},
+    "Rakesh\t\tKumar": {},
+    "Vibha\t\tGupta": {},
+    "Sameer\t\tPrabhu": {},
+    "Richa\t\tUpadhyay": {},
+    "Prakash\tChandra\tChhipa": {},
+    "Sumit\t\tRakesh": {},
+    "Hamam\t\tMokayed": {},
+    "Das chakladar, Debashis": {
+      "orcid": "0000-0002-6350-1019"
+    },
+    "De, Kanjar": {
+      "orcid": "0000-0003-0221-8268",
+      "affiliations": [
+        {
+          "name": "Luleå University of Technology",
+          "identifier": "https://ror.org/016st3p78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Marcus\t\tLiwicki": {},
+    "Foteini\tSimistira\tLiwicki": {},
+    "Rajkumar\t\tSaini": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8332198",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03546-z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2023.09.09.556960",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001336",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001336",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.33 GB (2049 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "SignEEG v1.0 is a multimodal biometric dataset pairing EEG with hand-drawn signatures from 70 subjects. EEG was recorded with an Emotiv Insight headset and signatures with a Wacom One tablet. Three paradigms of increasing brain engagement were used: visualizing a signature image, doing a signature in mind, and physically drawing a signature. Raw and pre-processed data are provided, along with baseline machine learning classification experiments.",
+  "methods_description": "EEG was recorded with an Emotiv Insight device (sampled at 128 Hz) and hand-drawn signatures were captured with a Wacom One sensor. Three paradigms were used: visualizing a signature image, doing a signature in mind, and physically drawing a signature. Recordings include genuine and forged signature tasks.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "biometrics"
+    },
+    {
+      "term": "handwritten signature"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "multimodal dataset"
+    }
+  ],
+  "source_hash": "acb87af0a444b6a49483cd43eea255ca1bd7592fdccbf2aaf6a755877aa85c69"
+}
