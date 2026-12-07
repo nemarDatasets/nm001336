@@ -1,0 +1,37 @@
+{
+  "Name": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Ashish \tRanjan \tMishra",
+    "Rakesh\t\tKumar",
+    "Vibha\t\tGupta",
+    "Sameer\t\tPrabhu",
+    "Richa\t\tUpadhyay",
+    "Prakash\tChandra\tChhipa",
+    "Sumit\t\tRakesh",
+    "Hamam\t\tMokayed",
+    "Das chakladar, Debashis",
+    "De, Kanjar",
+    "Marcus\t\tLiwicki",
+    "Foteini\tSimistira\tLiwicki",
+    "Rajkumar\t\tSaini"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.8332198",
+      "URL": "https://zenodo.org/records/8332198"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-024-03546-z",
+    "https://zenodo.org/records/8332198",
+    "https://doi.org/10.1101/2023.09.09.556960"
+  ],
+  "EthicsApprovals": [
+    "The ethical approval was obtained from the ethical review board - REC Sonbhadra, U.P., India, with reference number:72/13/REC/SONBH/2021."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

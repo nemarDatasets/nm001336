@@ -1,0 +1,38 @@
+# SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems. This deposit contains 76 participant(s); 2047 EEG recording(s); task(s): forged, genuine. Source record: https://zenodo.org/records/8332198.
+Noninvasive electroencephalography (EEG) is a method for measuring electrical brain activity from the surface of the scalp. Recent developments in artificial intelligence accelerate the automatic recognition of brain patterns, allowing more reliable and increasingly faster Brain-Computer interfaces, including biometric applications. Biometric research is also focusing on multimodal systems using EEG along with other modalities. This paper presents a new multimodal SignEEG v1.0 dataset based on EEG and hand-drawn signatures from 70 subjects. EEG signals and hand-drawn signatures have been collected with Emotiv Insight and Wacom One sensors, respectively. The multimodal data consists of three paradigms with increasing brain functioning: (i) visualizing a signature image, (ii) doing a signature in mind, and (iii) physically drawing a signature. Extensive experiments have been done in order to provide a solid baseline with machine learning classifiers. We release the raw, pre-processed data and easy-to-follow implementation details.
+
+This BIDS dataset contains 2047 recordings (2047 EDF) from 76 subject labels, 49.6 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Ashish 	Ranjan 	Mishra, Rakesh		Kumar, Vibha		Gupta, Sameer		Prabhu, Richa		Upadhyay, Prakash	Chandra	Chhipa, Sumit		Rakesh, Hamam		Mokayed, Das chakladar, Debashis, De, Kanjar, Marcus		Liwicki, Foteini	Simistira	Liwicki, Rajkumar		Saini. "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems". https://zenodo.org/records/8332198. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems, https://doi.org/10.5281/zenodo.8332198 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1038/s41597-024-03546-z
+
+## What was converted
+- Every EEG/physiological recording in EDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 76 subject labels result.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 2 .m file(s); 1 .ced file(s); everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 128.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The ethical approval was obtained from the ethical review board - REC Sonbhadra, U.P., India, with reference number:72/13/REC/SONBH/2021.
+
+## At a glance
+
+- 76 participant(s); 2047 EEG recording(s); task(s): forged, genuine; device (sidecar): n/a; sampling 128.0 Hz (conversion is signal-identical; details in Conversion above).

@@ -1,0 +1,19 @@
+{
+  "TaskName": "Signature EEG, forgery attempt",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 128.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 85.9921875,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 29,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Emotiv Insight EEG while the participant attempts to reproduce another participant's signature (the imitated subject is the acq label); SubjectID differs from SignerID (SignEEG v1.0 paper, Data records)."
+}
