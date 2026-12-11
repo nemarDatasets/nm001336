@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
+  "description": "SignEEG v1.0 is a multimodal biometric dataset pairing consumer-grade EEG with hand-drawn signatures. This BIDS release contains 2,047 raw EDF recordings from 76 subject directories (about 49.6 hours) recorded at 128 Hz, covering genuine and forged signature tasks. The original paradigms involve visualizing a signature image, mentally performing a signature, and physically drawing a signature, and are intended for developing EEG-based biometric systems.",
+  "methods_description": "EEG was recorded with an Emotiv Insight headset and hand-drawn signatures were captured with a Wacom One tablet. Three paradigms of increasing brain engagement were used: visualizing a signature image, doing a signature in mind, and physically drawing a signature. EDF files were copied unmodified into BIDS, with only header date and patient fields anonymised.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Ashish \tRanjan \tMishra": {},
     "Rakesh\t\tKumar": {},
@@ -27,6 +32,28 @@
     "Foteini\tSimistira\tLiwicki": {},
     "Rajkumar\t\tSaini": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "biometrics"
+    },
+    {
+      "term": "handwritten signature"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "multimodal dataset"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8332198",
@@ -54,14 +81,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "1.33 GB (2049 files)"
   ],
@@ -73,29 +97,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "SignEEG v1.0 is a multimodal biometric dataset pairing EEG with hand-drawn signatures from 70 subjects. EEG was recorded with an Emotiv Insight headset and signatures with a Wacom One tablet. Three paradigms of increasing brain engagement were used: visualizing a signature image, doing a signature in mind, and physically drawing a signature. Raw and pre-processed data are provided, along with baseline machine learning classification experiments.",
-  "methods_description": "EEG was recorded with an Emotiv Insight device (sampled at 128 Hz) and hand-drawn signatures were captured with a Wacom One sensor. Three paradigms were used: visualizing a signature image, doing a signature in mind, and physically drawing a signature. Recordings include genuine and forged signature tasks.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "biometrics"
-    },
-    {
-      "term": "handwritten signature"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "multimodal dataset"
-    }
-  ],
-  "source_hash": "acb87af0a444b6a49483cd43eea255ca1bd7592fdccbf2aaf6a755877aa85c69"
+  "source_hash": "8ec79a0c0783850871738411b6008d2162ba400398cd620a41478f1301d59350"
 }
