@@ -1,4 +1,4 @@
-1.0.1 2026-12-06
+1.0.1 2026-12-11
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
