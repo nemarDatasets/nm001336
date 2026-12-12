@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
-  "description": "SignEEG v1.0 is a multimodal biometric dataset pairing consumer-grade EEG with hand-drawn signatures. This BIDS release contains 2,047 raw EDF recordings from 76 subject directories (about 49.6 hours) recorded at 128 Hz, covering genuine and forged signature tasks. The original paradigms involve visualizing a signature image, mentally performing a signature, and physically drawing a signature, and are intended for developing EEG-based biometric systems.",
-  "methods_description": "EEG was recorded with an Emotiv Insight headset and hand-drawn signatures were captured with a Wacom One tablet. Three paradigms of increasing brain engagement were used: visualizing a signature image, doing a signature in mind, and physically drawing a signature. EDF files were copied unmodified into BIDS, with only header date and patient fields anonymised.",
+  "description": "SignEEG v1.0 is a multimodal dataset combining EEG recorded with an Emotiv Insight headset and hand-drawn signatures captured with a Wacom One tablet, intended for biometric research. Three paradigms of increasing brain engagement were used: visualizing a signature image, mentally performing a signature, and physically drawing a signature. This BIDS release contains 2,047 raw EDF recordings from 76 subject directories (about 49.6 hours, 128 Hz), with genuine and forged signature tasks.",
+  "methods_description": "EEG was acquired with an Emotiv Insight device at 128 Hz and hand-drawn signatures with a Wacom One sensor. Participants completed three paradigms: visualizing a signature image, doing a signature in mind, and physically drawing a signature. Ethical approval was obtained from REC Sonbhadra, U.P., India.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,7 +46,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "multimodal dataset"
+      "term": "multimodal"
     },
     {
       "term": "Electroencephalography",
@@ -97,5 +97,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8ec79a0c0783850871738411b6008d2162ba400398cd620a41478f1301d59350"
+  "source_hash": "6a98c55b2fd2987dfe2499b56e18c01be634489e8e1d3bfbc251ee675a364eff"
 }
