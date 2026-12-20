@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
-  "description": "SignEEG v1.0 is a multimodal dataset combining EEG recorded with an Emotiv Insight headset and hand-drawn signatures captured with a Wacom One tablet, intended for biometric research. Three paradigms of increasing brain engagement were used: visualizing a signature image, mentally performing a signature, and physically drawing a signature. This BIDS release contains 2,047 raw EDF recordings from 76 subject directories (about 49.6 hours, 128 Hz), with genuine and forged signature tasks.",
-  "methods_description": "EEG was acquired with an Emotiv Insight device at 128 Hz and hand-drawn signatures with a Wacom One sensor. Participants completed three paradigms: visualizing a signature image, doing a signature in mind, and physically drawing a signature. Ethical approval was obtained from REC Sonbhadra, U.P., India.",
+  "description": "SignEEG v1.0 is a multimodal biometric dataset of EEG recorded with an Emotiv Insight headset while participants produced genuine handwritten signatures or imitated (forged) signatures of other signers. This BIDS release contains 2,047 raw EDF recordings (about 49.6 h) across 76 subject labels, sampled at 128 Hz. The 76 labels come from the 70 original signers plus 6 additional EEG wearers who appear only as forgers. It supports research on EEG-based and multimodal biometric authentication and forgery detection.",
+  "methods_description": "EEG was recorded at 128 Hz with an Emotiv Insight headset (29 or 31 channels in the EDF exports) during single genuine or forged signature trials. Each EDF file holds one trial. Signal payloads were left unmodified, and only EDF header dates and ID fields were anonymized. Ethical approval was obtained from REC Sonbhadra, U.P., India.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,9 +30,27 @@
     },
     "Marcus\t\tLiwicki": {},
     "Foteini\tSimistira\tLiwicki": {},
-    "Rajkumar\t\tSaini": {}
+    "Rajkumar\t\tSaini": {},
+    "Ashish Ranjan Mishra": {},
+    "Rakesh Kumar": {},
+    "Vibha Gupta": {},
+    "Sameer Prabhu": {},
+    "Richa Upadhyay": {},
+    "Prakash Chandra Chhipa": {},
+    "Sumit Rakesh": {},
+    "Hamam Mokayed": {},
+    "Marcus Liwicki": {},
+    "Foteini Simistira Liwicki": {
+      "orcid": "0000-0002-6756-0147"
+    },
+    "Rajkumar Saini": {}
   },
   "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
     {
       "term": "EEG"
     },
@@ -43,15 +61,10 @@
       "term": "handwritten signature"
     },
     {
-      "term": "brain-computer interface"
+      "term": "signature forgery"
     },
     {
-      "term": "multimodal"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "Emotiv Insight"
     }
   ],
   "related_identifiers": [
@@ -87,7 +100,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.33 GB (2049 files)"
+    "1.36 GB (2100 files)"
   ],
   "formats": [
     ".edf",
@@ -97,5 +110,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6a98c55b2fd2987dfe2499b56e18c01be634489e8e1d3bfbc251ee675a364eff"
+  "source_hash": "fa1b4a162a266c83dfec71ff4cd65cde42349f4031cb0b1e2fc629b9ae0a5958"
 }
