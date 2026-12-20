@@ -1,38 +1,43 @@
 # SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems
 
-## What this dataset is
+## Overview
 
-BIDS (raw) EEG dataset: SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems. This deposit contains 76 participant(s); 2047 EEG recording(s); task(s): forged, genuine. Source record: https://zenodo.org/records/8332198.
-Noninvasive electroencephalography (EEG) is a method for measuring electrical brain activity from the surface of the scalp. Recent developments in artificial intelligence accelerate the automatic recognition of brain patterns, allowing more reliable and increasingly faster Brain-Computer interfaces, including biometric applications. Biometric research is also focusing on multimodal systems using EEG along with other modalities. This paper presents a new multimodal SignEEG v1.0 dataset based on EEG and hand-drawn signatures from 70 subjects. EEG signals and hand-drawn signatures have been collected with Emotiv Insight and Wacom One sensors, respectively. The multimodal data consists of three paradigms with increasing brain functioning: (i) visualizing a signature image, (ii) doing a signature in mind, and (iii) physically drawing a signature. Extensive experiments have been done in order to provide a solid baseline with machine learning classifiers. We release the raw, pre-processed data and easy-to-follow implementation details.
+This BIDS raw EEG dataset (`DatasetType: raw`) contains 2,047 raw `.edf` EEG recordings (totaling 49.59 h measured from EDF headers) across 76 BIDS subject labels (`sub-*`), converted from the public Zenodo v1 archive `SignEEGv1.0.zip` (`10.5281/zenodo.8332198`, CC-BY-4.0). Recordings were acquired with an Emotiv Insight headset while participants performed genuine signature (`task-genuine`) and signature forgery (`task-forged`) trials as described in the companion *Scientific Data* publication (`https://doi.org/10.1038/s41597-024-03546-z`).
 
-This BIDS (`raw`) dataset contains 2,047 raw `.edf` EEG recordings from 76 distinct subject ID directories found inside the public Zenodo v1 archive (`10.5281/zenodo.8332198`, `SignEEGv1.0.zip`), totaling 49.59 h (measured from EDF headers). Note: although the accompanying *Scientific Data* paper abstract summarizes 70 subjects, `SignEEGv1.0.zip` distributes 76 subject directories; all 76 are preserved one-for-one in `participants.tsv`, while the separate pre-processed `.mat` MATLAB structs, `.csv` signature drawings, `.m` scripts, and `.ced` montage file remain at Zenodo.
+## Subject Count and Label-Assignment Rule (70 Upstream Directories -> 76 BIDS Labels)
 
+The upstream Zenodo archive `SignEEGv1.0.zip` organizes files into 70 signer directories (matching the 70 subjects summarized in the *Scientific Data* article), where each recording carries both a `SubjectID` (the participant wearing the EEG headset) and a `SignerID` (whose signature is drawn or imitated). During BIDS conversion, each recording was assigned to `sub-<SubjectID>` based on the EEG wearer's numeric `SubjectID`:
+- When `SubjectID == SignerID`, the recording is stored under `sub-<SubjectID>` as `task-genuine`.
+- When `SubjectID != SignerID`, the recording is stored under `sub-<SubjectID>` as `task-forged` with `acq-imitating<SignerID>`.
+Across the 70 upstream signer directories, all 70 signers have `task-genuine` recordings (`55` also perform `task-forged` trials; `15` have `task-genuine` only), and `6` additional numeric `SubjectID` labels (`sub-000000000368539`, `sub-000000002886641`, `sub-002108410100015`, `sub-002108410100042`, `sub-002108410200036`, `sub-002108410300043`) appear exclusively as forgers (`task-forged`) within other signers' folders, producing `70 + 6 = 76` unique BIDS `sub-*` directories in `participants.tsv`.
 
-## Citation and contact
+## Recording Setup and Counts
 
-Ashish 	Ranjan 	Mishra, Rakesh		Kumar, Vibha		Gupta, Sameer		Prabhu, Richa		Upadhyay, Prakash	Chandra	Chhipa, Sumit		Rakesh, Hamam		Mokayed, Das chakladar, Debashis, De, Kanjar, Marcus		Liwicki, Foteini	Simistira	Liwicki, Rajkumar		Saini. "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems". https://zenodo.org/records/8332198.
+- **Participants / BIDS subject directories:** 76 (`sub-*`)
+- **Recordings:** 2,047 continuous EDF recordings (49.59 h total)
+- **Tasks:** `genuine` (participant's own signature), `forged` (imitating another signer's signature, denoted by `acq-imitating<SignerID>`)
+- **Sampling Rate:** 128.0 Hz
+- **Channel Counts:** 29 or 31 channels per recording (Emotiv Insight EDF exports; exact per-recording channel lists are given in `*_channels.tsv`)
+- **Signal Preservation:** EDF signal payloads are preserved unmodified (no filtering, resampling, or channel removal); only EDF header dates and patient/recording ID fields were anonymized.
 
-## Source
-Upstream record: SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems, https://doi.org/10.5281/zenodo.8332198 (CC-BY-4.0), retrieved 2026-12-06.
-Associated publication: https://doi.org/10.1038/s41597-024-03546-z
+## Events
 
-## What was converted
-- Every EEG/physiological recording in EDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 76 subject labels result.
+No `*_events.tsv` files are included in this release because each EDF file in the upstream archive represents a single genuine or forged signature trial without separate timestamped event-marker tables.
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 2 .m file(s); 1 .ced file(s); everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+## File Layout and Derivatives
 
-## Conversion
+- `sub-<SubjectID>/eeg/`: per-subject EEG subdirectories containing `*_task-{genuine,forged}_*_eeg.edf`, `*_eeg.json`, and `*_channels.tsv`.
+- Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README`.
+- `derivatives/neuralreport/`: automated BIDS quality-control summary (`report.html` and `summary.json`) generated for the 2,047 EEG recordings.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars retaining the source signal values. Sidecar sampling frequency: 128.0 Hz.
+## Upstream Files Omitted from This Release
 
-## Licence and ethics status (2026-12-06)
+Non-EDF files from the upstream Zenodo archive remain at `https://doi.org/10.5281/zenodo.8332198` and are omitted from this raw EEG BIDS deposit: preprocessed `.mat` MATLAB structs, Wacom One `.csv` signature drawings, 2 `.m` MATLAB scripts, and 1 `.ced` montage file. No per-subject demographics were added beyond the numeric subject labels in `participants.tsv`.
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The ethical approval was obtained from the ethical review board - REC Sonbhadra, U.P., India, with reference number:72/13/REC/SONBH/2021.
+## Citation, Licence, and Ethics
 
-## At a glance
-
-- 76 participant(s); 2047 EEG recording(s); task(s): forged, genuine; device (sidecar): n/a; sampling 128.0 Hz.
+- **Authors:** Ashish Ranjan Mishra, Rakesh Kumar, Vibha Gupta, Sameer Prabhu, Richa Upadhyay, Prakash Chandra Chhipa, Sumit Rakesh, Hamam Mokayed, Das chakladar, Debashis, De, Kanjar, Marcus Liwicki, Foteini Simistira Liwicki, Rajkumar Saini
+- **Source dataset:** *SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems*, Zenodo v1, https://doi.org/10.5281/zenodo.8332198 (`https://zenodo.org/records/8332198`).
+- **Associated publication:** https://doi.org/10.1038/s41597-024-03546-z
+- **Licence:** CC-BY-4.0 (matching the upstream Zenodo record; see `LICENSE`).
+- **Ethics:** The ethical approval was obtained from the ethical review board - REC Sonbhadra, U.P., India, with reference number:72/13/REC/SONBH/2021.

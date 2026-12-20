@@ -4,19 +4,19 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Ashish \tRanjan \tMishra",
-    "Rakesh\t\tKumar",
-    "Vibha\t\tGupta",
-    "Sameer\t\tPrabhu",
-    "Richa\t\tUpadhyay",
-    "Prakash\tChandra\tChhipa",
-    "Sumit\t\tRakesh",
-    "Hamam\t\tMokayed",
+    "Ashish Ranjan Mishra",
+    "Rakesh Kumar",
+    "Vibha Gupta",
+    "Sameer Prabhu",
+    "Richa Upadhyay",
+    "Prakash Chandra Chhipa",
+    "Sumit Rakesh",
+    "Hamam Mokayed",
     "Das chakladar, Debashis",
     "De, Kanjar",
-    "Marcus\t\tLiwicki",
-    "Foteini\tSimistira\tLiwicki",
-    "Rajkumar\t\tSaini"
+    "Marcus Liwicki",
+    "Foteini Simistira Liwicki",
+    "Rajkumar Saini"
   ],
   "SourceDatasets": [
     {
@@ -33,6 +33,6 @@
   "EthicsApprovals": [
     "The ethical approval was obtained from the ethical review board - REC Sonbhadra, U.P., India, with reference number:72/13/REC/SONBH/2021."
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
