@@ -1,3 +1,6 @@
+1.0.5	2026-12-20
+	- Completed README File Layout to list the 76 subject-root sub-*_scans.tsv files and all 4 files under derivatives/neuralreport/.
+
 1.0.4	2026-12-20
 	- Removed tab characters from Authors in dataset_description.json and README.
 	- Corrected README subject-count explanation (70 upstream signer directories yielding 76 unique BIDS SubjectID labels: 70 with genuine recordings plus 6 forger-only SubjectIDs) with the exact label-assignment rule.

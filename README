@@ -26,9 +26,9 @@ No `*_events.tsv` files are included in this release because each EDF file in th
 
 ## File Layout and Derivatives
 
-- `sub-<SubjectID>/eeg/`: per-subject EEG subdirectories containing `*_task-{genuine,forged}_*_eeg.edf`, `*_eeg.json`, and `*_channels.tsv`.
+- `sub-<SubjectID>/`: per-subject directories containing `sub-<SubjectID>_scans.tsv` at subject root (76 files total) and `eeg/` subdirectories with `*_task-{genuine,forged}_*_eeg.edf`, `*_eeg.json`, and `*_channels.tsv`.
 - Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README`.
-- `derivatives/neuralreport/`: automated BIDS quality-control summary (`report.html` and `summary.json`) generated for the 2,047 EEG recordings.
+- `derivatives/neuralreport/`: 4-file automated BIDS quality-control summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`) generated for the 2,047 EEG recordings.
 
 ## Upstream Files Omitted from This Release
 
