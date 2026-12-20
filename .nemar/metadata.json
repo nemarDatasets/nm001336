@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
-  "description": "SignEEG v1.0 is a multimodal biometric dataset of EEG recorded with an Emotiv Insight headset while participants produced genuine handwritten signatures or imitated (forged) signatures of other signers. This BIDS release contains 2,047 raw EDF recordings (about 49.6 h) across 76 subject labels, sampled at 128 Hz. The 76 labels come from the 70 original signers plus 6 additional EEG wearers who appear only as forgers. It supports research on EEG-based and multimodal biometric authentication and forgery detection.",
-  "methods_description": "EEG was recorded at 128 Hz with an Emotiv Insight headset (29 or 31 channels in the EDF exports) during single genuine or forged signature trials. Each EDF file holds one trial. Signal payloads were left unmodified, and only EDF header dates and ID fields were anonymized. Ethical approval was obtained from REC Sonbhadra, U.P., India.",
+  "description": "SignEEG v1.0 is a multimodal EEG dataset for biometric research. It contains 2,047 Emotiv Insight EEG recordings (about 49.6 hours) from 76 BIDS subject labels, collected while participants produced genuine handwritten signatures or imitated other signers' signatures. The BIDS conversion preserves the raw EDF signals from the public Zenodo archive.",
+  "methods_description": "EEG was recorded with an Emotiv Insight headset at 128 Hz (29 or 31 channels per recording) while participants wrote their own signature (genuine task) or imitated another signer's signature (forged task). Each EDF file holds a single signature trial. Signals were left unfiltered, and only EDF header dates and ID fields were anonymized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,6 +52,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
+      "term": "Biometry",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001696"
+    },
+    {
+      "term": "Handwriting",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006216"
+    },
+    {
       "term": "EEG"
     },
     {
@@ -81,7 +91,7 @@
     {
       "identifier": "10.1101/2023.09.09.556960",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001336",
@@ -110,5 +120,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fa1b4a162a266c83dfec71ff4cd65cde42349f4031cb0b1e2fc629b9ae0a5958"
+  "source_hash": "cba9d6e193b4e452255a1d715269d5db6eccf142607015a07a1a0b97325b5bab"
 }
