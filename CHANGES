@@ -1,3 +1,6 @@
+1.0.6	2026-12-20
+	- Aligned .nemar/metadata.json authors with dataset_description.json Authors (removing tab-separated duplicates) and wrote 2047 without comma in README.
+
 1.0.5	2026-12-20
 	- Completed README File Layout to list the 76 subject-root sub-*_scans.tsv files and all 4 files under derivatives/neuralreport/.
 

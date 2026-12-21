@@ -2,7 +2,7 @@
 
 ## Overview
 
-This BIDS raw EEG dataset (`DatasetType: raw`) contains 2,047 raw `.edf` EEG recordings (totaling 49.59 h measured from EDF headers) across 76 BIDS subject labels (`sub-*`), converted from the public Zenodo v1 archive `SignEEGv1.0.zip` (`10.5281/zenodo.8332198`, CC-BY-4.0). Recordings were acquired with an Emotiv Insight headset while participants performed genuine signature (`task-genuine`) and signature forgery (`task-forged`) trials as described in the companion *Scientific Data* publication (`https://doi.org/10.1038/s41597-024-03546-z`).
+This BIDS raw EEG dataset (`DatasetType: raw`) contains 2047 raw `.edf` EEG recordings (totaling 49.59 h measured from EDF headers) across 76 BIDS subject labels (`sub-*`), converted from the public Zenodo v1 archive `SignEEGv1.0.zip` (`10.5281/zenodo.8332198`, CC-BY-4.0). Recordings were acquired with an Emotiv Insight headset while participants performed genuine signature (`task-genuine`) and signature forgery (`task-forged`) trials as described in the companion *Scientific Data* publication (`https://doi.org/10.1038/s41597-024-03546-z`).
 
 ## Subject Count and Label-Assignment Rule (70 Upstream Directories -> 76 BIDS Labels)
 
@@ -14,7 +14,7 @@ Across the 70 upstream signer directories, all 70 signers have `task-genuine` re
 ## Recording Setup and Counts
 
 - **Participants / BIDS subject directories:** 76 (`sub-*`)
-- **Recordings:** 2,047 continuous EDF recordings (49.59 h total)
+- **Recordings:** 2047 continuous EDF recordings (49.59 h total)
 - **Tasks:** `genuine` (participant's own signature), `forged` (imitating another signer's signature, denoted by `acq-imitating<SignerID>`)
 - **Sampling Rate:** 128.0 Hz
 - **Channel Counts:** 29 or 31 channels per recording (Emotiv Insight EDF exports; exact per-recording channel lists are given in `*_channels.tsv`)
@@ -28,7 +28,7 @@ No `*_events.tsv` files are included in this release because each EDF file in th
 
 - `sub-<SubjectID>/`: per-subject directories containing `sub-<SubjectID>_scans.tsv` at subject root (76 files total) and `eeg/` subdirectories with `*_task-{genuine,forged}_*_eeg.edf`, `*_eeg.json`, and `*_channels.tsv`.
 - Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README`.
-- `derivatives/neuralreport/`: 4-file automated BIDS quality-control summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`) generated for the 2,047 EEG recordings.
+- `derivatives/neuralreport/`: 4-file automated BIDS quality-control summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`) generated for the 2047 EEG recordings.
 
 ## Upstream Files Omitted from This Release
 
