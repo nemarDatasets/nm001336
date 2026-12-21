@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
-  "description": "SignEEG v1.0 is a multimodal biometric dataset of raw EEG recorded with an Emotiv Insight headset while participants produced genuine handwritten signatures or imitated (forged) the signatures of other signers. The BIDS release contains 2047 EDF recordings (about 49.6 h) from 76 subject labels, sampled at 128 Hz. It is intended for research on EEG-based and multimodal biometric authentication and signature verification.",
-  "methods_description": "EEG was recorded with a 128 Hz Emotiv Insight headset while participants performed genuine signature trials or imitated another signer's signature. Each EDF file is a single trial. Signal payloads are unmodified, with only EDF header dates and patient/recording ID fields anonymized. Ethical approval was granted by REC Sonbhadra, U.P., India.",
+  "description": "SignEEG v1.0 is a multimodal biometric dataset of EEG recorded with an Emotiv Insight headset while participants produced genuine handwritten signatures and imitated (forged) signatures of other signers. This BIDS release contains 2047 raw EDF recordings (about 49.6 hours) across 76 subject labels, sampled at 128 Hz. It supports research on EEG-based biometric authentication and signature verification.",
+  "methods_description": "EEG was acquired with an Emotiv Insight headset at 128 Hz (29 or 31 channels per recording) during genuine signature and signature forgery trials. Each EDF file holds a single trial. Signals are unmodified apart from anonymization of EDF header dates and ID fields. Recordings were converted to BIDS from the Zenodo archive, with the EEG wearer's SubjectID as the subject label.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,11 +52,6 @@
     },
     {
       "term": "Emotiv Insight"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -73,7 +68,7 @@
     {
       "identifier": "10.1101/2023.09.09.556960",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001336",
@@ -102,5 +97,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "16aa1a89896f40af17a1f4b6e68e66115b07929cbcff565d54318af36deb5d0c"
+  "source_hash": "2561e13704a51f4a4ed7141d09a1bd76e41eb37d9f2e92b35ec87ce8c87b4221"
 }
