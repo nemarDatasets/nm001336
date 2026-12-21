@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "SignEEG v1.0 : Multimodal Electroencephalography and Signature Database for Biometric Systems",
-  "description": "SignEEG v1.0 is a multimodal EEG dataset for biometric research. It contains 2,047 Emotiv Insight EEG recordings (about 49.6 hours) from 76 BIDS subject labels, collected while participants produced genuine handwritten signatures or imitated other signers' signatures. The BIDS conversion preserves the raw EDF signals from the public Zenodo archive.",
-  "methods_description": "EEG was recorded with an Emotiv Insight headset at 128 Hz (29 or 31 channels per recording) while participants wrote their own signature (genuine task) or imitated another signer's signature (forged task). Each EDF file holds a single signature trial. Signals were left unfiltered, and only EDF header dates and ID fields were anonymized.",
+  "description": "SignEEG v1.0 is a multimodal biometric dataset of raw EEG recorded with an Emotiv Insight headset while participants produced genuine handwritten signatures or imitated (forged) the signatures of other signers. The BIDS release contains 2047 EDF recordings (about 49.6 h) from 76 subject labels, sampled at 128 Hz. It is intended for research on EEG-based and multimodal biometric authentication and signature verification.",
+  "methods_description": "EEG was recorded with a 128 Hz Emotiv Insight headset while participants performed genuine signature trials or imitated another signer's signature. Each EDF file is a single trial. Signal payloads are unmodified, with only EDF header dates and patient/recording ID fields anonymized. Ethical approval was granted by REC Sonbhadra, U.P., India.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,21 +36,6 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Biometry",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001696"
-    },
-    {
-      "term": "Handwriting",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006216"
-    },
-    {
       "term": "EEG"
     },
     {
@@ -63,7 +48,15 @@
       "term": "signature forgery"
     },
     {
+      "term": "authentication"
+    },
+    {
       "term": "Emotiv Insight"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -109,5 +102,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "cba9d6e193b4e452255a1d715269d5db6eccf142607015a07a1a0b97325b5bab"
+  "source_hash": "16aa1a89896f40af17a1f4b6e68e66115b07929cbcff565d54318af36deb5d0c"
 }
